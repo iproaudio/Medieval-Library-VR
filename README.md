@@ -14,7 +14,7 @@ Collect all four before the timer hits 00:00 to win. Otherwise, the room closes 
 
 - Showcase (itch.io): https://xuanesk.itch.io/medieval-library-of-hispanic-literature-irish-vr
 - Demo video: https://www.youtube.com/watch?v=T2qnjkyaau8
-- Quest test video: https://youtu.be/gtUt-v5HmUM
+- Quest test video: https://www.youtube.com/watch?v=OHR6t1KUa_s
 
 ## Technologies used
 
