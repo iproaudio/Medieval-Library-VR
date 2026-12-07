@@ -12,7 +12,7 @@ Collect all four before the timer hits 00:00 to win. Otherwise, the room closes 
 > Course project for *213043_2 Virtual Reality*, Multimedia Engineering, UNAD (Cali, Colombia).
 > Author: Juan Carlos Solano Navarro.
 
-- Showcase (itch.io): `[PASTE LINK]`
+- Showcase (itch.io): https://xuanesk.itch.io/medieval-library-of-hispanic-literature-irish-vr
 - Demo video: https://www.youtube.com/watch?v=T2qnjkyaau8
 - Quest test video: https://youtu.be/gtUt-v5HmUM
 
